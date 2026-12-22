@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Заявка №853933</title>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="demo"><label for="state">Демо-режим. Состояние заявки:</label> <select id="state"></select></div>
+<main>
+  <h1>Заявка №853933</h1>
+  <section class="status" aria-live="polite">
+    <p class="pay" id="pay"></p>
+    <h2 id="headline">Загружаем заявку…</h2>
+    <p id="text"></p>
+    <ol id="steps"></ol>
+    <p><b>Что дальше:</b> <span id="next"></span></p>
+    <p><b>От вас:</b> <span id="action"></span></p>
+    <div id="money">
+      <p class="total"><span id="totalLabel"></span> <strong id="total"></strong></p>
+      <p id="totalNote"></p>
+      <a class="button" id="invoice" download>Скачать счёт (PDF)</a>
+      <small>Учебный документ, не для реальных платежей.</small>
+    </div>
+  </section>
+  <section>
+    <h2>Товары</h2>
+    <ol id="items"></ol>
+  </section>
+  <section>
+    <h2>Плательщик</h2>
+    <dl id="payer"></dl>
+  </section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
